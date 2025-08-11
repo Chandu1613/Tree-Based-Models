@@ -1,0 +1,2 @@
+# Ignore the Random Forest model file
+classification/models/random_forest.pkl
